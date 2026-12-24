@@ -13,6 +13,7 @@
     "zip:chrome": "wxt zip -b chrome",
     "zip:safari": "wxt zip -b safari",
     "typecheck": "tsc --noEmit",
+    "update-characters": "node scripts/update-characters.mjs",
     "postinstall": "wxt prepare"
   },
   "devDependencies": {
