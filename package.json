@@ -1,0 +1,22 @@
+{
+  "name": "wandering-inn-wiki-extension",
+  "description": "Wiki companion for reading The Wandering Inn.",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@9.10.0",
+  "scripts": {
+    "dev": "wxt",
+    "build": "pnpm build:chrome && pnpm build:safari",
+    "build:chrome": "wxt build -b chrome",
+    "build:safari": "wxt build -b safari",
+    "zip:chrome": "wxt zip -b chrome",
+    "zip:safari": "wxt zip -b safari",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "wxt": "^0.21.5"
+  }
+}
